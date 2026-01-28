@@ -1,1 +1,1 @@
-Welcome to the app_termostato wiki!
+# Bienvenidos a la Wiki de App_Termostato
